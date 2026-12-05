@@ -85,12 +85,24 @@ Practical exposure to networking concepts, infrastructure, and hands-on technica
 
 ## 🤝 Connect With Me
 
-<p>
-<a href="https://github.com/ahmedrocky-net"><img src="https://img.shields.io/badge/GitHub-26384B?style=for-the-badge&logo=github&logoColor=F1F6FC" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/ahmed-rocky-05a076431/"><img src="https://img.shields.io/badge/LinkedIn-789CB2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/></a>
-<a href="https://ahmedrocky-net.github.io/"><img src="https://img.shields.io/badge/Portfolio-83B9D0?style=for-the-badge&logo=googlechrome&logoColor=102030" alt="Portfolio"/></a>
-<a href="mailto:ahmedrocky206@gmail.com"><img src="https://img.shields.io/badge/Email-B7A9C9?style=for-the-badge&logo=gmail&logoColor=302A3A" alt="Email"/></a>
-</p>
+<table>
+  <tr>
+    <td><a href="https://github.com/ahmedrocky-net"><img src="https://cdn.simpleicons.org/github/181717" width="24" alt="GitHub logo"/></a></td>
+    <td><a href="https://github.com/ahmedrocky-net">GitHub — ahmedrocky-net</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.linkedin.com/in/ahmed-rocky-05a076431/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24" alt="LinkedIn logo"/></a></td>
+    <td><a href="https://www.linkedin.com/in/ahmed-rocky-05a076431/">LinkedIn — Ahmed Rocky</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://ahmedrocky-net.github.io/"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="24" alt="Portfolio logo"/></a></td>
+    <td><a href="https://ahmedrocky-net.github.io/">Portfolio — ahmedrocky-net.github.io</a></td>
+  </tr>
+  <tr>
+    <td><a href="mailto:ahmedrocky206@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="24" alt="Gmail logo"/></a></td>
+    <td><a href="mailto:ahmedrocky206@gmail.com">Email — ahmedrocky206@gmail.com</a></td>
+  </tr>
+</table>
 
 <div align="center">
 
