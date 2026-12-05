@@ -29,7 +29,7 @@ I enjoy building practical labs, troubleshooting networks, and exploring the tec
 
 **Networking Fundamentals**
 
-<img src="https://img.shields.io/badge/TCP%2FIP-718BAA?style=flat-square" alt="TCP/IP"/> <img src="https://img.shields.io/badge/IPv4-718BAA?style=flat-square" alt="IPv4"/> <img src="https://img.shields.io/badge/ subnetting-718BAA?style=flat-square" alt="Subnetting"/> <img src="https://img.shields.io/badge/Ethernet-718BAA?style=flat-square" alt="Ethernet"/> <img src="https://img.shields.io/badge/UTP%20Cabling-718BAA?style=flat-square" alt="UTP Cabling"/> <img src="https://img.shields.io/badge/Cisco%20IOS-718BAA?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-718BAA?style=flat-square" alt="TCP/IP"/> <img src="https://img.shields.io/badge/IPv4-718BAA?style=flat-square" alt="IPv4"/> <img src="https://img.shields.io/badge/Subnetting-718BAA?style=flat-square" alt="Subnetting"/> <img src="https://img.shields.io/badge/Ethernet-718BAA?style=flat-square" alt="Ethernet"/> <img src="https://img.shields.io/badge/UTP%20Cabling-718BAA?style=flat-square" alt="UTP Cabling"/> <img src="https://img.shields.io/badge/Cisco%20IOS-718BAA?style=flat-square&logo=cisco&logoColor=white" alt="Cisco IOS"/>
 
 **Routing & Switching**
 
@@ -72,7 +72,7 @@ I enjoy building practical labs, troubleshooting networks, and exploring the tec
 ## 💼 Experience
 
 **Industrial Attachment Trainee — Networking**  
-[CSL Academy](https://www.google.com/search?q=CSL+Academy+Bangladesh) · September 2026 – January 2027
+CSL Academy · September 2026 – January 2027
 
 Practical exposure to networking concepts, infrastructure, and hands-on technical learning.
 
