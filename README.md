@@ -1,87 +1,136 @@
-<!-- NOC DASHBOARD / PROFILE README -->
-
 <div align="center">
 
 # AHMED ROCKY
-### NETWORK OPERATIONS CENTER · PROFILE DASHBOARD
 
-**Future Network Engineer** · CSE Diploma Student · Chuadanga, Bangladesh
+### Future Network Engineer
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ONLINE-00b894?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedrocky-net.github.io/)
-[![GitHub](https://img.shields.io/badge/GITHUB-ahmedrocky--net-161b22?style=for-the-badge&logo=github)](https://github.com/ahmedrocky-net)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmed-rocky-05a076431/)
+*Building reliable networks through hands-on learning, configuration & troubleshooting.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-42D9F5?style=for-the-badge&logo=googlechrome&logoColor=07111F)](https://ahmedrocky-net.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedrocky-net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rocky-05a076431/)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedrocky206@gmail.com)
+
+📍 Chuadanga, Bangladesh
 
 </div>
 
 ---
 
-## SYSTEM OVERVIEW
+## 01 — About Me
 
-| MONITOR | STATUS |
-|:--|:--|
-| Current focus | Computer Networking |
-| Learning track | CCNA · MikroTik · IT Essentials |
-| Hands-on labs | Cisco Packet Tracer |
-| Practical experience | **Industrial Attachment Trainee — Networking** · CSL Academy |
-| Education | Diploma in CSE · Magura Government Polytechnic Institute |
-| Location | Chuadanga, Bangladesh |
+Hi, I'm **Ahmed Rocky**, a Diploma in Computer Science & Engineering student from Chuadanga, Bangladesh.
 
-> I’m Ahmed Rocky, a CSE diploma student focused on building practical networking skills through configuration labs, troubleshooting, and hands-on IT practice.
+Currently studying at **Magura Government Polytechnic Institute**. I'm passionate about computer networking, infrastructure and IT systems.
 
-## NETWORK & IT SKILLS
-
-| DOMAIN | TECHNOLOGIES / TOPICS |
-|:--|:--|
-| **Networking Fundamentals** | TCP/IP, IPv4, Subnetting, Ethernet, Network Media & Interfaces, UTP Cabling |
-| **Routing & Switching** | Cisco IOS, VLAN, Inter-VLAN Routing, OSPF, HSRP, Static Routing, DHCP |
-| **Network Services & Security** | DHCP Client, DHCP Relay, Standard ACL, SSH, Device Security |
-| **Platforms & Tools** | Cisco Packet Tracer, MikroTik |
-| **IT Essentials** | PC Assembly, BIOS/UEFI, OS Fundamentals, OS Boot, OS Installation, Windows, System Maintenance, IT System Management |
-| **Troubleshooting** | Network and switch troubleshooting, connectivity diagnosis |
-
-## LAB ACTIVITY · CISCO PACKET TRACER
-
-Practical networking projects and configuration labs:
-
-| ID | PROJECT | KEY TOPICS |
-|:--:|:--|:--|
-| 01 | VLAN Project | VLAN, Switching |
-| 02 | Inter-VLAN Routing (ROAS) | Router-on-a-Stick |
-| 03 | OSPF Routing | Dynamic Routing |
-| 04 | OSPF + DHCP Client + DHCP Relay | OSPF, DHCP |
-| 05 | HSRP + OSPF + Static Default Routing | Gateway Redundancy |
-| 06 | HSRP + Tracking + OSPF Redistribution | Failover, Redistribution |
-| 07 | OSPF + HSRP + Standard ACL | Routing, Redundancy, ACL |
-| 08 | OSPF × VLAN | Routing, Segmentation |
-| 09 | Basic Switching | Switch Configuration |
-| 10 | Basic Router & Switch Security | Device Security |
-
-<div align="center">
-
-[![View Packet Tracer Labs](https://img.shields.io/badge/OPEN_ALL_PACKET_TRACER_PROJECTS-2962FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedrocky-net/Cisco-Packet-Tracer-Projects)
-
-</div>
-
-## EDUCATION & EXPERIENCE
-
-- **Diploma in Computer Science & Engineering**  
-  Magura Government Polytechnic Institute · 2022–2027
-
-- **Industrial Attachment Trainee — Networking**  
-  CSL Academy · Sep 2026–Jan 2027
-
-## CONTACT
-
-- **Email:** [ahmedrocky206@gmail.com](mailto:ahmedrocky206@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ahmed-rocky-05a076431](https://www.linkedin.com/in/ahmed-rocky-05a076431/)
-- **Portfolio:** [ahmedrocky-net.github.io](https://ahmedrocky-net.github.io/)
+My current focus is Cisco networking, CCNA concepts, MikroTik and practical network troubleshooting.
 
 ---
 
+## 02 — Technical Expertise
+
+**NETWORKING FUNDAMENTALS**
+- TCP/IP · IPv4 · Subnetting
+- Ethernet · Network Media & Interfaces
+- UTP Cabling
+
+**ROUTING & SWITCHING**
+- Cisco IOS · VLAN · Inter-VLAN Routing
+- OSPF · HSRP · Static Routing
+- DHCP Client · DHCP Relay
+- Ethernet Switching · MAC Address Table
+
+**NETWORK SECURITY & TROUBLESHOOTING**
+- SSH · Standard ACL · Device Security
+- Switch Configuration & Troubleshooting
+
+**PLATFORMS & IT**
+- Cisco Packet Tracer · MikroTik
+- PC Assembly · BIOS/UEFI
+- Windows · OS Installation · System Maintenance
+- IT Essentials · IT System Management
+
+---
+
+## 03 — Featured Projects
+
+*Cisco Packet Tracer / Hands-on Networking Labs*
+
+**01. VLAN Project**  
+Network segmentation and VLAN configuration.
+
+**02. Inter-VLAN Routing (ROAS)**  
+Communication between different VLANs.
+
+**03. OSPF Routing**  
+Dynamic routing configuration.
+
+**04. OSPF + DHCP Client + DHCP Relay**  
+Routing and DHCP integration.
+
+**05. HSRP + OSPF + Static Default Routing**  
+Gateway redundancy and routing.
+
+**06. HSRP + Tracking + OSPF Redistribution**  
+Gateway failover and route redistribution.
+
+**07. OSPF + HSRP + Standard ACL**  
+Routing, redundancy and access control.
+
+**08. OSPF × VLAN**  
+VLAN segmentation integrated with OSPF.
+
+**09. Basic Switching**  
+Switch configuration fundamentals.
+
+**10. Basic Router & Switch Security**  
+Basic network device security.
+
 <div align="center">
 
-**NETWORKING · CONFIGURATION · TROUBLESHOOTING · CONTINUOUS LEARNING**
+[![Explore All Projects](https://img.shields.io/badge/Explore_All_Projects-42D9F5?style=for-the-badge&logo=github&logoColor=07111F)](https://github.com/ahmedrocky-net/Cisco-Packet-Tracer-Projects)
 
-<sub>Profile dashboard maintained by Ahmed Rocky.</sub>
+</div>
+
+---
+
+## 04 — Education
+
+**Diploma in Computer Science & Engineering**  
+Magura Government Polytechnic Institute  
+2022 – 2027
+
+---
+
+## 05 — Experience
+
+**Industrial Attachment Trainee — Networking**  
+CSL Academy  
+September 2026 – January 2027
+
+---
+
+## 06 — Current Focus
+
+- Strengthening CCNA networking concepts
+- Practicing routing and switching configurations
+- Learning MikroTik
+- Improving network troubleshooting skills
+- Building practical networking projects
+
+---
+
+## 07 — Let's Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-101A2A?style=flat-square&logo=googlechrome&logoColor=42D9F5)](https://ahmedrocky-net.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-101A2A?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmedrocky-net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-rocky-05a076431/)
+[![Email](https://img.shields.io/badge/Email-101A2A?style=flat-square&logo=gmail&logoColor=42D9F5)](mailto:ahmedrocky206@gmail.com)
+
+<br>
+
+*Learn. Configure. Troubleshoot. Grow.*
 
 </div>
